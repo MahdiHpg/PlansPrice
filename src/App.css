@@ -1,0 +1,68 @@
+.container {
+  width: 1000px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.cardParent {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 30%);
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.card {
+  width: 100%;
+  display: block;
+  background-color: transparent;
+  border: 2px solid #dbdbdb;
+  transform: skewY(-4deg);
+  transition: all 0.4s ease-in;
+  cursor: pointer;
+}
+.card:hover {
+  background-color: azure;
+  opacity: 0.9;
+}
+.card:hover .cardBody,
+.card:hover p {
+  color: #000 !important;
+}
+.card:hover button {
+  background-color: orangered;
+}
+.card .cardBody {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  transform: skewY(4deg);
+  padding: 40px 30px;
+}
+.card p {
+  color: #fff;
+  font-weight: bold;
+}
+.card .planType {
+  font-size: 32px;
+  color: orangered;
+}
+
+.card button {
+  width: 100%;
+  display: block;
+  background-color: dimgrey;
+  color: #fff;
+  padding: 10px;
+  cursor: pointer;
+}
+.card button:disabled {
+  background-color: dimgrey !important;
+}
